@@ -1,0 +1,349 @@
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+}
+
+body, html {
+  height: 100%;
+  width: 100%;
+  font-family: 'Segoe UI', sans-serif;
+}
+
+/* Hero Section */
+.hero {
+  background-image: url('images/kobby-mendez-q54Oxq44MZs-unsplash.jpg');
+  background-size: cover;
+  background-position: center;
+  width: 100%;
+  height: 100vh;
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  text-align: center;
+}
+
+.content {
+  background-color: rgba(255, 255, 255, 0.8);
+  padding: 30px;
+  border-radius: 15px;
+  box-shadow: 0 0 15px rgba(0,0,0,0.3);
+}
+
+h1 {
+  font-size: 3.5em;
+  color: #7b2d26;
+  margin-bottom: 15px;
+}
+
+p {
+  font-size: 1.5em;
+  color: #333;
+}
+
+/* Buttons */
+.buttons {
+  margin-top: 20px;
+}
+
+.btn {
+  display: inline-block;
+  padding: 12px 25px;
+  font-size: 1em;
+  margin: 0 10px;
+  border-radius: 30px;
+  text-decoration: none;
+  background-color: #7b2d26;
+  color: white;
+  border: none;
+  transition: all 0.3s ease;
+}
+
+.btn:hover {
+  background-color: #591f1a;
+}
+
+.btn.outline {
+  background-color: transparent;
+  color: #7b2d26;
+  border: 2px solid #7b2d26;
+}
+
+.btn.outline:hover {
+  background-color: #7b2d26;
+  color: white;
+}
+
+/* Section 2 - Who We Are */
+.class2 {
+  display: flex;
+  flex-wrap: wrap;
+  padding: 60px 10%;
+  background-color: #fff;
+  align-items: center;
+  justify-content: center;
+  gap: 40px;
+}
+
+.class2 .left {
+  flex: 1 1 400px;
+  height: 350px;
+  background-image: url("images/shayna-douglas-CQvFD9HrDyY-unsplash.jpg");
+  background-size: cover;
+  background-position: center;
+  border-radius: 15px;
+  box-shadow: 0 0 20px rgba(0,0,0,0.2);
+}
+
+.class2 .right {
+  flex: 1 1 400px;
+  padding: 10px;
+}
+
+.class2 .right h2 {
+  font-size: 2.5em;
+  margin-bottom: 20px;
+  color: #7b2d26;
+}
+
+.class2 .right p {
+  font-size: 1.1em;
+  line-height: 1.6;
+  color: #444;
+  margin-bottom: 20px;
+}
+
+.class2 .right ul {
+  list-style: none;
+  padding-left: 0;
+}
+
+.class2 .right ul li {
+  font-size: 1.1em;
+  margin-bottom: 10px;
+  color: #333;
+  display: flex;
+  align-items: center;
+}
+/*class3*/
+.class3 {
+  display: flex;
+  flex-wrap: wrap;
+  padding: 60px 10%;
+  background-color: #fff;
+  align-items: center;
+  justify-content: center;
+  gap: 40px;
+}
+
+.class3 .left {
+  flex: 1 1 400px;
+  padding: 10px;
+}
+
+.class3 .left h2 {
+  font-size: 2.5em;
+  margin-bottom: 20px;
+  color: #7b2d26;
+}
+
+.class3 .left p {
+  font-size: 1.1em;
+  line-height: 1.6;
+  color: #444;
+  margin-bottom: 20px;
+}
+
+.class3 .right {
+  flex: 1 1 400px;
+  height: 350px;
+  background-image: url("images/heather-ford-Fq54FqucgCE-unsplash.jpg");
+  background-size: cover;
+  background-position: center;
+  border-radius: 15px;
+  box-shadow: 0 0 20px rgba(0,0,0,0.2);
+
+  border: 2px solid red;
+}
+/*class4*/.class4 {
+  padding: 60px 10%;
+  background-color: #fff8f8;
+  text-align: center;
+}
+
+.class4 h2 {
+  font-size: 2.8em;
+  color: #7b2d26;
+  margin-bottom: 10px;
+}
+
+.class4 .subtitle {
+  font-size: 1.2em;
+  color: #555;
+  margin-bottom: 50px;
+}
+
+.donuts-container {
+  display: flex;
+  flex-wrap: wrap;
+  justify-content: center;
+  gap: 40px;
+}
+
+.donut-card {
+  flex: 1 1 300px;
+  max-width: 300px;
+  height: 380px;
+  border-radius: 15px;
+  box-shadow: 0 0 15px rgba(0,0,0,0.1);
+  background-size: cover;
+  background-position: center;
+  display: flex;
+  flex-direction: column;
+  justify-content: flex-end;
+  padding: 20px;
+  color: white;
+  position: relative;
+  overflow: hidden;
+}
+
+
+.donut-card.one {
+  background-image: url("images/alexander-grey-s4RaGIo2eYI-unsplash.jpg");
+}
+
+.donut-card.two {
+  background-image: url("images/elena-koycheva-PFzy4N0_R3M-unsplash.jpg");
+}
+
+.donut-card.three {
+  background-image: url("images/irham-setyaki-VFZHLMlHW1M-unsplash.jpg");
+}
+
+
+.donut-card::before {
+  content: "";
+  position: absolute;
+  inset: 0;
+  background: rgba(0,0,0,0.35);
+  border-radius: 15px;
+  z-index: 0;
+}
+
+.donut-card h3,
+.donut-card p {
+  position: relative;
+  z-index: 1;
+  text-shadow: 0 0 5px rgba(0,0,0,0.5);
+}
+
+.donut-card h3 {
+  font-size: 1.4em;
+  margin-bottom: 8px;
+}
+
+.donut-card p {
+  font-size: 1em;
+}.order-form-section {
+  background-color: #fff5f5;
+  padding: 60px 10%;
+}
+
+.order-form-flex {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 40px;
+  align-items: center;
+  justify-content: center;
+}
+
+.order-img-side {
+  flex: 1 1 400px;
+}
+
+.order-img {
+  width: 100%;
+  border-radius: 15px;
+  box-shadow: 0 0 15px rgba(0,0,0,0.2);
+}
+
+.order-form-container {
+  flex: 1 1 400px;
+}
+
+.order-form-container h2 {
+  font-size: 2.5em;
+  color: #7b2d26;
+  margin-bottom: 20px;
+}
+
+.order-form-container form {
+  display: flex;
+  flex-direction: column;
+  gap: 15px;
+}
+
+.order-form-container input,
+.order-form-container select,
+.order-form-container textarea {
+  padding: 12px;
+  font-size: 1em;
+  border: 1px solid #ccc;
+  border-radius: 10px;
+  outline: none;
+}
+.contact-container {
+  display: flex;
+  flex-wrap: wrap;
+  min-height: 100vh;
+  padding: 50px 10%;
+  background-color: #fff0f0;
+  gap: 40px;
+  align-items: center;
+  justify-content: center;
+}
+
+.contact-left {
+  flex: 1 1 400px;
+}
+
+.contact-img {
+  width: 100%;
+  border-radius: 15px;
+  box-shadow: 0 0 15px rgba(0,0,0,0.2);
+}
+
+.contact-right {
+  flex: 1 1 400px;
+}
+
+.contact-right h2 {
+  font-size: 2.5em;
+  color: #7b2d26;
+  margin-bottom: 20px;
+}
+
+.contact-right p {
+  font-size: 1.1em;
+  color: #444;
+  margin-bottom: 30px;
+}
+
+.contact-right form {
+  display: flex;
+  flex-direction: column;
+  gap: 15px;
+}
+
+.contact-right input,
+.contact-right textarea {
+  padding: 12px;
+  font-size: 1em;
+  border: 1px solid #ccc;
+  border-radius: 10px;
+  outline: none;
+}
+
+.contact-right button {
+  align-self: flex-start;
+}
